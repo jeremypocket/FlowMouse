@@ -347,7 +347,8 @@
 			{ direction: '→', action: 'search' }
 		],
 		linkDragGestures: [
-			{ direction: '→', action: 'openLink' }
+			{ direction: '→', action: 'openLink' },
+			{ direction: '←', action: 'openLink', active: false }
 		],
 		imageDragGestures: [
 			{ direction: '→', action: 'openImage' }
